@@ -4,6 +4,10 @@ After:
 
 <img width="1920" height="1080" alt="MyAniVault showcase image" src="https://github.com/user-attachments/assets/ad80ae41-af95-416a-8626-4ae759471880" />
 
+or even 
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/49c4bf3d-f20e-4603-8846-62ed00dec0ea" />
+
+
 
 
 
